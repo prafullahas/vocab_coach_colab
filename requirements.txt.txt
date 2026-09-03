@@ -1,0 +1,9 @@
+spacy
+requests
+pandas
+numpy
+scikit-learn
+matplotlib
+sentence-transformers
+torch
+jupyter
